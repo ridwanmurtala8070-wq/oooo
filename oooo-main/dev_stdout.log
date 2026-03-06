@@ -1,0 +1,204 @@
+
+> rest-express@1.0.0 dev
+> tsx server/index.ts
+
+09:46:40 PM [server] Port 5000 is already in use. This is expected if Vite is running on the same port in dev mode.
+09:46:40 PM [express] AI key validation failed: 401 User not found. undefined
+09:46:40 PM [express] AI mock mode enabled - will provide demo responses
+09:46:41 PM [scanner] Forex Market Check: Day=1, Hour=21, isWeekend=false
+09:46:41 PM [scanner] Found 1 active crypto bindings (out of 1).
+09:46:41 PM [scanner] [scanner] symbolsToScan: ADA/USDT, SOL/USDT, XRP/USDT, USDC/USDT, SAHARA/USDT, BNB/USDT, PEPE/USDT, LINK/USDT, DOGE/USDT, SUI/USDT
+09:46:41 PM [scanner] [scanner] processing ADA/USDT
+09:46:42 PM [scanner] [scanner] processing SOL/USDT
+09:46:42 PM [scanner] [scanner] processing XRP/USDT
+09:46:43 PM [scanner] [scanner] processing USDC/USDT
+09:46:43 PM [scanner] [scanner] processing SAHARA/USDT
+09:46:44 PM [scanner] [scanner] processing BNB/USDT
+09:46:44 PM [scanner] [scanner] processing PEPE/USDT
+09:46:45 PM [scanner] [scanner] processing LINK/USDT
+09:46:45 PM [scanner] [scanner] processing DOGE/USDT
+09:46:46 PM [monitor] [monitor] No active signals to monitor.
+09:46:46 PM [monitor] [monitor] Total signals in DB: 0
+09:46:46 PM [scanner] [scanner] processing SUI/USDT
+09:46:46 PM [scanner] Found 1 active forex bindings (out of 1).
+09:46:46 PM [scanner] [scanner] symbolsToScan: EUR/AUD, EUR/GBP, EUR/USD, CAD/JPY, GBP/USD, USD/JPY, GBP/CAD, USD/CHF, GBP/JPY, USD/CAD
+09:46:46 PM [scanner] [scanner] processing EUR/AUD
+09:46:47 PM [scanner] [scanner] processing EUR/GBP
+09:46:47 PM [scanner] [scanner] processing EUR/USD
+09:46:48 PM [scanner] [scanner] processing CAD/JPY
+09:46:50 PM [scanner] [scanner] processing GBP/USD
+09:46:51 PM [scanner] [scanner] processing USD/JPY
+09:46:51 PM [scanner] [scanner] processing GBP/CAD
+09:46:53 PM [scanner] [scanner] processing USD/CHF
+09:46:54 PM [scanner] [scanner] processing GBP/JPY
+09:46:54 PM [scanner] [scanner] processing USD/CAD
+09:48:40 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+09:48:40 PM [monitor] [monitor] No active signals to monitor.
+09:48:40 PM [monitor] [monitor] Total signals in DB: 0
+09:50:40 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+09:50:40 PM [monitor] [monitor] No active signals to monitor.
+09:50:40 PM [monitor] [monitor] Total signals in DB: 0
+09:51:40 PM [scanner] Forex Market Check: Day=1, Hour=21, isWeekend=false
+09:51:40 PM [scanner] Found 1 active crypto bindings (out of 1).
+09:51:40 PM [scanner] [scanner] symbolsToScan: LEASH/USDT, ZEC/USDT, SAHARA/USDT, ADA/USDT, USD1/USDT, NEAR/USDT, AAVE/USDT, DOGE/USDT, AVAX/USDT, SOL/USDT
+09:51:40 PM [scanner] [scanner] processing LEASH/USDT
+09:51:41 PM [scanner] [scanner] processing ZEC/USDT
+09:51:41 PM [scanner] [scanner] processing SAHARA/USDT
+09:51:42 PM [scanner] [scanner] processing ADA/USDT
+09:51:42 PM [scanner] [scanner] processing USD1/USDT
+09:51:43 PM [scanner] [scanner] processing NEAR/USDT
+09:51:43 PM [scanner] [scanner] processing AAVE/USDT
+09:51:44 PM [scanner] [scanner] processing DOGE/USDT
+09:51:44 PM [scanner] [scanner] processing AVAX/USDT
+09:51:45 PM [scanner] [scanner] processing SOL/USDT
+09:51:46 PM [scanner] Found 1 active forex bindings (out of 1).
+09:51:46 PM [scanner] [scanner] symbolsToScan: USD/CAD, AUD/JPY, NZD/USD, AUD/USD, CAD/JPY, EUR/JPY, AUD/CAD, EUR/AUD, GBP/CAD, USD/CHF
+09:51:46 PM [scanner] [scanner] processing USD/CAD
+09:51:46 PM [scanner] [scanner] processing AUD/JPY
+09:51:47 PM [scanner] [scanner] processing NZD/USD
+09:51:47 PM [scanner] [scanner] processing AUD/USD
+09:51:48 PM [scanner] [scanner] processing CAD/JPY
+09:51:48 PM [scanner] [scanner] processing EUR/JPY
+09:51:49 PM [scanner] [scanner] processing AUD/CAD
+09:51:49 PM [scanner] [scanner] processing EUR/AUD
+09:51:50 PM [scanner] [scanner] processing GBP/CAD
+09:51:50 PM [scanner] [scanner] processing USD/CHF
+09:52:40 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+09:52:40 PM [monitor] [monitor] No active signals to monitor.
+09:52:40 PM [monitor] [monitor] Total signals in DB: 0
+09:54:40 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+09:54:40 PM [monitor] [monitor] No active signals to monitor.
+09:54:40 PM [monitor] [monitor] Total signals in DB: 0
+09:56:40 PM [scanner] Forex Market Check: Day=1, Hour=21, isWeekend=false
+09:56:40 PM [scanner] Found 1 active crypto bindings (out of 1).
+09:56:40 PM [scanner] [scanner] symbolsToScan: BTC/USDT, ETH/USDT, ZEC/USDT, ENSO/USDT, AAVE/USDT, XAUT/USDT, LINK/USDT, AVAX/USDT, DOGE/USDT, PENDLE/USDT
+09:56:40 PM [scanner] [scanner] processing BTC/USDT
+09:56:40 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+09:56:40 PM [monitor] [monitor] No active signals to monitor.
+09:56:40 PM [monitor] [monitor] Total signals in DB: 0
+09:56:41 PM [scanner] [scanner] processing ETH/USDT
+09:56:41 PM [scanner] [scanner] processing ZEC/USDT
+09:56:42 PM [scanner] [scanner] processing ENSO/USDT
+09:56:42 PM [scanner] [scanner] processing AAVE/USDT
+09:56:43 PM [scanner] [scanner] processing XAUT/USDT
+09:56:43 PM [scanner] [scanner] processing LINK/USDT
+09:56:44 PM [scanner] [scanner] processing AVAX/USDT
+09:56:44 PM [scanner] [scanner] processing DOGE/USDT
+09:56:45 PM [scanner] [scanner] processing PENDLE/USDT
+09:56:45 PM [scanner] Found 1 active forex bindings (out of 1).
+09:56:45 PM [scanner] [scanner] symbolsToScan: EUR/AUD, USD/JPY, AUD/CAD, NZD/USD, EUR/JPY, USD/CAD, GBP/USD, CAD/JPY, AUD/JPY, GBP/JPY
+09:56:45 PM [scanner] [scanner] processing EUR/AUD
+09:56:46 PM [scanner] [scanner] processing USD/JPY
+09:56:47 PM [scanner] [scanner] processing AUD/CAD
+09:56:48 PM [scanner] [scanner] processing NZD/USD
+09:56:48 PM [scanner] [scanner] processing EUR/JPY
+09:56:49 PM [scanner] [scanner] processing USD/CAD
+09:56:49 PM [scanner] [scanner] processing GBP/USD
+09:56:50 PM [scanner] [scanner] processing CAD/JPY
+09:56:50 PM [scanner] [scanner] processing AUD/JPY
+09:56:52 PM [scanner] [scanner] processing GBP/JPY
+09:58:40 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+09:58:40 PM [monitor] [monitor] No active signals to monitor.
+09:58:40 PM [monitor] [monitor] Total signals in DB: 0
+10:00:40 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+10:00:40 PM [monitor] [monitor] No active signals to monitor.
+10:00:40 PM [monitor] [monitor] Total signals in DB: 0
+10:01:40 PM [scanner] Forex Market Check: Day=1, Hour=22, isWeekend=false
+10:01:40 PM [scanner] Found 1 active crypto bindings (out of 1).
+10:01:40 PM [scanner] [scanner] symbolsToScan: PEPE/USDT, BTC/USDT, ADA/USDT, ETH/USDT, PAXG/USDT, PENDLE/USDT, ZEC/USDT, CRV/USDT, SUI/USDT, USDC/USDT
+10:01:40 PM [scanner] [scanner] processing PEPE/USDT
+10:01:41 PM [scanner] [scanner] processing BTC/USDT
+10:01:41 PM [scanner] [scanner] processing ADA/USDT
+10:01:42 PM [scanner] [scanner] processing ETH/USDT
+10:01:42 PM [scanner] [scanner] processing PAXG/USDT
+10:01:43 PM [scanner] [scanner] processing PENDLE/USDT
+10:01:43 PM [scanner] [scanner] processing ZEC/USDT
+10:01:44 PM [scanner] [scanner] processing CRV/USDT
+10:01:44 PM [scanner] [scanner] processing SUI/USDT
+10:01:45 PM [scanner] [scanner] processing USDC/USDT
+10:01:45 PM [scanner] Found 1 active forex bindings (out of 1).
+10:01:45 PM [scanner] [scanner] symbolsToScan: USD/CAD, EUR/USD, EUR/GBP, USD/CHF, GBP/JPY, AUD/JPY, EUR/AUD, AUD/USD, CAD/JPY, GBP/USD
+10:01:45 PM [scanner] [scanner] processing USD/CAD
+10:01:46 PM [scanner] [scanner] processing EUR/USD
+10:01:47 PM [scanner] [scanner] processing EUR/GBP
+10:01:47 PM [scanner] [scanner] processing USD/CHF
+10:01:48 PM [scanner] [scanner] processing GBP/JPY
+10:01:48 PM [scanner] [scanner] processing AUD/JPY
+10:01:49 PM [scanner] [scanner] processing EUR/AUD
+10:01:50 PM [scanner] [scanner] processing AUD/USD
+10:01:51 PM [scanner] [scanner] processing CAD/JPY
+10:01:52 PM [scanner] [scanner] processing GBP/USD
+10:02:40 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+10:02:40 PM [monitor] [monitor] No active signals to monitor.
+10:02:40 PM [monitor] [monitor] Total signals in DB: 0
+10:04:40 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+10:04:40 PM [monitor] [monitor] No active signals to monitor.
+10:04:40 PM [monitor] [monitor] Total signals in DB: 0
+r] [monitor] Heartbeat: Monitoring loop triggered
+09:53:45 PM [monitor] [monitor] No active signals to monitor.
+09:53:45 PM [monitor] [monitor] Total signals in DB: 0
+09:55:45 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+09:55:45 PM [monitor] [monitor] No active signals to monitor.
+09:55:45 PM [monitor] [monitor] Total signals in DB: 0
+09:57:45 PM [scanner] Forex Market Check: Day=1, Hour=21, isWeekend=false
+09:57:45 PM [scanner] Found 1 active crypto bindings (out of 1).
+09:57:45 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+09:57:45 PM [monitor] [monitor] No active signals to monitor.
+09:57:45 PM [monitor] [monitor] Total signals in DB: 0
+09:57:46 PM [scanner] [scanner] symbolsToScan: HYPE/USDT, NEAR/USDT, TRX/USDT, USDC/USDT, LEASH/USDT, DOT/USDT, BTC/USDT, PEPE/USDT, LTC/USDT, USD1/USDT
+09:57:46 PM [scanner] [scanner] processing HYPE/USDT
+09:57:47 PM [scanner] [scanner] processing NEAR/USDT
+09:57:47 PM [scanner] [scanner] processing TRX/USDT
+09:57:48 PM [scanner] [scanner] processing USDC/USDT
+09:57:48 PM [scanner] [scanner] processing LEASH/USDT
+09:57:49 PM [scanner] [scanner] processing DOT/USDT
+09:57:49 PM [scanner] [scanner] processing BTC/USDT
+09:57:50 PM [scanner] [scanner] processing PEPE/USDT
+09:57:50 PM [scanner] [scanner] processing LTC/USDT
+09:57:51 PM [scanner] [scanner] processing USD1/USDT
+09:57:51 PM [scanner] Found 1 active forex bindings (out of 1).
+09:57:51 PM [scanner] [scanner] symbolsToScan: AUD/CAD, EUR/USD, GBP/USD, AUD/JPY, USD/CHF, EUR/GBP, EUR/AUD, AUD/USD, NZD/USD, CAD/JPY
+09:57:51 PM [scanner] [scanner] processing AUD/CAD
+09:57:53 PM [scanner] [scanner] processing EUR/USD
+09:57:54 PM [scanner] [scanner] processing GBP/USD
+09:57:55 PM [scanner] [scanner] processing AUD/JPY
+09:57:56 PM [scanner] [scanner] processing USD/CHF
+09:57:57 PM [scanner] [scanner] processing EUR/GBP
+09:57:58 PM [scanner] [scanner] processing EUR/AUD
+09:57:59 PM [scanner] [scanner] processing AUD/USD
+09:57:59 PM [scanner] [scanner] processing NZD/USD
+09:58:00 PM [scanner] [scanner] processing CAD/JPY
+09:59:45 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+09:59:45 PM [monitor] [monitor] No active signals to monitor.
+09:59:45 PM [monitor] [monitor] Total signals in DB: 0
+10:01:45 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+10:01:45 PM [monitor] [monitor] No active signals to monitor.
+10:01:45 PM [monitor] [monitor] Total signals in DB: 0
+10:02:45 PM [scanner] Forex Market Check: Day=1, Hour=22, isWeekend=false
+10:02:45 PM [scanner] Found 1 active crypto bindings (out of 1).
+10:02:45 PM [scanner] [scanner] symbolsToScan: AVAX/USDT, BTC/USDT, XAUT/USDT, SAHARA/USDT, BNB/USDT, ENSO/USDT, LINK/USDT, PAXG/USDT, ETH/USDT, USDS/USDT
+10:02:45 PM [scanner] [scanner] processing AVAX/USDT
+10:02:45 PM [scanner] [scanner] processing BTC/USDT
+10:02:46 PM [scanner] [scanner] processing XAUT/USDT
+10:02:46 PM [scanner] [scanner] processing SAHARA/USDT
+10:02:47 PM [scanner] [scanner] processing BNB/USDT
+10:02:47 PM [scanner] [scanner] processing ENSO/USDT
+10:02:48 PM [scanner] [scanner] processing LINK/USDT
+10:02:48 PM [scanner] [scanner] processing PAXG/USDT
+10:02:49 PM [scanner] [scanner] processing ETH/USDT
+10:02:49 PM [scanner] [scanner] processing USDS/USDT
+10:02:50 PM [scanner] Found 1 active forex bindings (out of 1).
+10:02:50 PM [scanner] [scanner] symbolsToScan: NZD/USD, GBP/USD, EUR/USD, USD/JPY, EUR/JPY, AUD/JPY, EUR/AUD, CAD/JPY, USD/CHF, EUR/GBP
+10:02:50 PM [scanner] [scanner] processing NZD/USD
+10:02:50 PM [scanner] [scanner] processing GBP/USD
+10:02:51 PM [scanner] [scanner] processing EUR/USD
+10:02:51 PM [scanner] [scanner] processing USD/JPY
+10:02:52 PM [scanner] [scanner] processing EUR/JPY
+10:02:52 PM [scanner] [scanner] processing AUD/JPY
+10:02:53 PM [scanner] [scanner] processing EUR/AUD
+10:02:53 PM [scanner] [scanner] processing CAD/JPY
+10:02:54 PM [scanner] [scanner] processing USD/CHF
+10:02:54 PM [scanner] [scanner] processing EUR/GBP
+10:03:45 PM [monitor] [monitor] Heartbeat: Monitoring loop triggered
+10:03:45 PM [monitor] [monitor] No active signals to monitor.
+10:03:45 PM [monitor] [monitor] Total signals in DB: 0
